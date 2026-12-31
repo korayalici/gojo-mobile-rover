@@ -45,4 +45,4 @@ kicad-cli sch erc hardware/motor-driver/MotorDriver.kicad_sch
 
 ## Design reference
 
-The [TI L293D datasheet](https://www.ti.com/lit/ds/symlink/l293d.pdf) provides output-stage, input threshold, thermal and operating specifications. The as-built board photo is in the README. Engineering claims in the archive refer to the course build; there is no new physical test of the hardware.
+The [TI L293D datasheet](https://www.ti.com/lit/ds/symlink/l293d.pdf) provides output-stage, input threshold, thermal and operating specifications. The as-built board photo is in the README. The archived schematic specifies C1 and C2 as 0.1 µF bypass capacitors and C3 as a 100 µF bulk capacitor, along with three indicator footprints and test points. In the assembled-board photo, the LED positions are unpopulated. C1 and C2 appear to differ physically from the intended schematic bypass parts; their installed capacitance and exact part type have not been verified. The photo documents an assembled board revision, not a verified as-built BOM. Indicator operation is not claimed. Engineering claims in the archive refer to the course build; there is no new physical test of the hardware.

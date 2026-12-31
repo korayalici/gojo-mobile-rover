@@ -6,7 +6,7 @@ A three-person team designed, fabricated, assembled, and competed with a remotel
 
 | Competition rover | Fabricated motor-driver PCB |
 | :---: | :---: |
-| <img src="media/competition-rover.jpg" alt="Rover with extended arm on the competition floor" width="340"> | <img src="media/assembled-motor-driver.jpg" alt="Populated custom two-layer motor-driver board" width="340"> |
+| <img src="media/competition-rover.jpg" alt="Rover with extended arm on the competition floor" width="340"> | <img src="media/assembled-motor-driver.jpg" alt="Assembled motor-driver PCB (indicator footprints unpopulated; capacitor values not physically verified)" width="340"> |
 
 > **Project archive, not a turnkey build.** All three board layouts and the motor-driver schematic/project survive. The complete tournament firmware and equivalent editable final schematics for the other boards have not been recovered. The assembled rover and second-place result are documented in the team's final report; the archived PCB revisions do not necessarily include all wiring fixes made during integration.
 
@@ -43,7 +43,7 @@ The motor power return is routed through the protection board's current-sense pa
 - One L293DNE dual H-bridge drives both TT motors from a nominal 9.6 V pack; separate 5 V logic rail.
 - Four direction signals and two PWM enable signals from the Pico.
 - 1 kHz PWM with a 60% duty ceiling in the recovered bench-test script, intended to reduce average drive and thermal stress.
-- Two 0.1 µF bypass capacitors, 100 µF bulk capacitor, power/fault indicator circuits and three test points.
+- The archived schematic specifies C1 and C2 as 0.1 µF bypass capacitors and C3 as a 100 µF bulk capacitor, along with three indicator footprints and test points. In the assembled-board photo, the LED positions are unpopulated. C1 and C2 appear to differ physically from the intended schematic bypass parts; their installed capacitance and exact part type have not been verified. The photo documents an assembled board revision, not a verified as-built BOM. Indicator operation is not claimed.
 - Custom two-layer, through-hole PCB with wider power/motor routing and a ground pour.
 - Active-low FAULT interface to the separate analog protection board; software response is polling-based.
 
